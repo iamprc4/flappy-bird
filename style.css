@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* Custom Utilities & Animations */
+.animate-spin-slow {
+  animation: spin 8s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Custom Scrollbar Styling */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 4px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 99px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 99px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+/* Custom Glowing effects */
+.glow-teal {
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+}
+
+.glow-amber {
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+}
+
+/* Base Body Styling */
+body {
+  background-image: radial-gradient(circle at center, #0c255c 0%, #010512 100%);
+  background-attachment: fixed;
+}
+
+/* Active touch feedbacks */
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Custom styles for canvas overlay interactions */
+#arcade-wrapper {
+  aspect-ratio: 480/800;
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.75);
+}
+

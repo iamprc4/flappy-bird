@@ -1,0 +1,6 @@
+{
+  "name": "Flappy Bird",
+  "description": "An arcade Flappy Bird game with sound, custom animations, day/night cycle, golden pipes, local and real-time Firebase leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
